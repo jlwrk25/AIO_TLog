@@ -1,0 +1,18 @@
+{
+  "projectInfo": {
+    "name": "HR_AIO",
+    "description": "Time Log application with selfies."
+  },
+  "databaseSchema": {
+    "logs": {
+      "path": "logs/{logId}",
+      "description": "Store user time logs",
+      "fields": {
+        "logType": "string",
+        "timestamp": "number",
+        "selfieBase64": "string",
+        "dateString": "string"
+      }
+    }
+  }
+}

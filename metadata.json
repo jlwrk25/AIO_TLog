@@ -1,0 +1,6 @@
+{
+  "name": "HR_AIO",
+  "description": "A time log app for HR with live selfie capture and Firebase storage",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
